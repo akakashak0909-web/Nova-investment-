@@ -1,0 +1,1058 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+
+<title>NOVO GROWTH | Smart Digital Platform</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+:root{
+    --green:#079b55;
+    --light:#eafff2;
+    --dark:#075c35;
+    --white:#ffffff;
+    --text:#17251c;
+    --muted:#718078;
+    --border:#dceee2;
+}
+
+body{
+    background:#ffffff;
+    color:var(--text);
+    overflow-x:hidden;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+.container{
+    width:100%;
+    max-width:1150px;
+    padding:0 22px;
+    margin:auto;
+}
+
+/* HEADER */
+
+header{
+    width:100%;
+    background:#ffffff;
+    border-bottom:1px solid #e5f0e8;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+.navbar{
+    max-width:1150px;
+    margin:auto;
+    padding:17px 22px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo{
+    width:49px;
+    height:49px;
+    background:linear-gradient(135deg,#0cba68,#04743e);
+    border-radius:16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    font-size:29px;
+    font-weight:900;
+    box-shadow:0 6px 18px #079b5530;
+}
+
+.brand h2{
+    font-size:20px;
+    font-weight:900;
+    letter-spacing:1px;
+}
+
+.brand h2 span{
+    color:var(--green);
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:27px;
+}
+
+.nav-links a{
+    color:#405147;
+    text-decoration:none;
+    font-size:14px;
+    font-weight:600;
+}
+
+.nav-links a:hover{
+    color:var(--green);
+}
+
+.nav-register{
+    background:var(--green);
+    color:white!important;
+    padding:13px 23px;
+    border-radius:40px;
+}
+
+/* HERO */
+
+.hero{
+    background:
+    radial-gradient(circle at 80% 10%,#d9ffe8 0%,transparent 35%),
+    linear-gradient(135deg,#f3fff7,#ffffff 65%);
+    padding:85px 0 65px;
+    text-align:center;
+}
+
+.tag{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:#e3f9eb;
+    border:1px solid #c4ebd2;
+    color:#087943;
+    padding:11px 19px;
+    border-radius:40px;
+    font-size:13px;
+    font-weight:bold;
+    margin-bottom:25px;
+}
+
+.hero h1{
+    font-size:clamp(42px,8vw,76px);
+    line-height:1.1;
+    font-weight:900;
+    letter-spacing:-2px;
+    margin-bottom:23px;
+}
+
+.hero h1 span{
+    color:var(--green);
+}
+
+.hero p{
+    max-width:650px;
+    margin:auto;
+    font-size:17px;
+    color:#65766a;
+    line-height:1.9;
+}
+
+.hero-buttons{
+    display:flex;
+    justify-content:center;
+    gap:16px;
+    margin-top:34px;
+}
+
+.btn{
+    min-width:155px;
+    text-decoration:none;
+    padding:17px 28px;
+    border-radius:50px;
+    font-size:15px;
+    font-weight:800;
+    transition:.3s;
+}
+
+.btn-green{
+    color:white;
+    background:linear-gradient(135deg,#10b96b,#078148);
+    box-shadow:0 10px 24px #079b5530;
+}
+
+.btn-white{
+    color:var(--green);
+    background:white;
+    border:2px solid var(--green);
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+/* AI GROWTH GRAPH */
+
+.growth-section{
+    max-width:850px;
+    margin:65px auto 0;
+    padding:25px;
+    background:white;
+    border:1px solid #dcefe3;
+    border-radius:27px;
+    box-shadow:0 15px 50px #075c3510;
+    text-align:left;
+}
+
+.growth-head{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.growth-title{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.ai-icon{
+    width:48px;
+    height:48px;
+    background:#e3f9eb;
+    color:var(--green);
+    border-radius:15px;
+    display:grid;
+    place-items:center;
+    font-size:25px;
+}
+
+.growth-title h3{
+    font-size:19px;
+}
+
+.growth-title p{
+    font-size:12px;
+    color:#849189;
+    margin-top:5px;
+}
+
+.live{
+    background:#e5f9ed;
+    color:#087d43;
+    border-radius:30px;
+    padding:9px 14px;
+    font-size:11px;
+    font-weight:bold;
+}
+
+.chart{
+    margin-top:30px;
+    width:100%;
+    background:linear-gradient(180deg,#f0fff5,#ffffff);
+    border-radius:18px;
+    padding:10px;
+    overflow:hidden;
+}
+
+.chart svg{
+    width:100%;
+    display:block;
+}
+
+.chart-labels{
+    display:flex;
+    justify-content:space-between;
+    color:#89968d;
+    font-size:11px;
+    padding:10px 5px 0;
+}
+
+.growth-note{
+    color:#718078;
+    font-size:12px;
+    line-height:1.7;
+    margin-top:15px;
+}
+
+/* COMMON SECTIONS */
+
+section.content-section{
+    padding:85px 0;
+}
+
+.section-heading{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.section-heading .small{
+    color:var(--green);
+    font-size:13px;
+    font-weight:800;
+    letter-spacing:2px;
+    margin-bottom:13px;
+}
+
+.section-heading h2{
+    font-size:clamp(30px,5vw,43px);
+    font-weight:900;
+    margin-bottom:15px;
+}
+
+.section-heading h2 span{
+    color:var(--green);
+}
+
+.section-heading p{
+    color:var(--muted);
+    line-height:1.8;
+    font-size:15px;
+    max-width:600px;
+    margin:auto;
+}
+
+/* SERVICES */
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:22px;
+}
+
+.service-card{
+    padding:32px 25px;
+    border:1px solid var(--border);
+    background:linear-gradient(140deg,#ffffff,#f3fff7);
+    border-radius:24px;
+    transition:.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 15px 35px #079b5515;
+    border-color:#8dd9ad;
+}
+
+.service-icon{
+    width:67px;
+    height:67px;
+    border-radius:20px;
+    display:grid;
+    place-items:center;
+    background:#e1f8e9;
+    color:var(--green);
+    font-size:32px;
+    margin-bottom:22px;
+}
+
+.service-card h3{
+    font-size:23px;
+    margin-bottom:13px;
+}
+
+.service-card p{
+    font-size:14px;
+    color:#718078;
+    line-height:1.9;
+}
+
+.service-link{
+    display:inline-block;
+    margin-top:20px;
+    color:var(--green);
+    font-size:13px;
+    font-weight:800;
+    text-decoration:none;
+}
+
+/* ABOUT */
+
+.about{
+    background:#f1fff6;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:45px;
+    align-items:center;
+}
+
+.about-visual{
+    background:linear-gradient(135deg,#079b55,#064d2d);
+    border-radius:30px;
+    padding:55px 25px;
+    color:white;
+    text-align:center;
+    box-shadow:0 20px 40px #079b5520;
+}
+
+.about-visual .big-logo{
+    font-size:75px;
+    font-weight:900;
+}
+
+.about-visual h3{
+    font-size:27px;
+    letter-spacing:2px;
+}
+
+.about-text .small{
+    color:var(--green);
+    font-weight:bold;
+    letter-spacing:2px;
+    font-size:13px;
+}
+
+.about-text h2{
+    font-size:40px;
+    line-height:1.2;
+    margin:16px 0;
+}
+
+.about-text h2 span{
+    color:var(--green);
+}
+
+.about-text p{
+    color:#718078;
+    line-height:2;
+    font-size:15px;
+}
+
+/* HOW IT WORKS */
+
+.steps{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.step{
+    border:1px solid var(--border);
+    padding:30px 22px;
+    border-radius:22px;
+    text-align:center;
+}
+
+.step-number{
+    background:#e4f9ec;
+    color:var(--green);
+    width:57px;
+    height:57px;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    font-size:22px;
+    font-weight:900;
+    margin:0 auto 20px;
+}
+
+.step h3{
+    font-size:19px;
+    margin-bottom:12px;
+}
+
+.step p{
+    color:#718078;
+    line-height:1.8;
+    font-size:13px;
+}
+
+/* FEATURES */
+
+.features{
+    background:#f7fff9;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+}
+
+.feature{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    background:white;
+    padding:22px;
+    border:1px solid var(--border);
+    border-radius:18px;
+}
+
+.feature-icon{
+    min-width:49px;
+    height:49px;
+    background:#e4f9ec;
+    border-radius:15px;
+    display:grid;
+    place-items:center;
+    color:var(--green);
+    font-size:23px;
+}
+
+.feature h3{
+    font-size:16px;
+    margin-bottom:7px;
+}
+
+.feature p{
+    color:#849189;
+    font-size:12px;
+    line-height:1.6;
+}
+
+/* CTA */
+
+.cta{
+    margin:75px auto;
+    background:linear-gradient(120deg,#087b43,#10b96b);
+    border-radius:30px;
+    padding:55px 25px;
+    text-align:center;
+    color:white;
+}
+
+.cta h2{
+    font-size:clamp(30px,5vw,43px);
+    margin-bottom:17px;
+}
+
+.cta p{
+    color:#e0ffeb;
+    font-size:15px;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.cta a{
+    display:inline-block;
+    background:white;
+    color:#087b43;
+    padding:16px 35px;
+    border-radius:40px;
+    font-weight:900;
+    text-decoration:none;
+}
+
+/* FOOTER */
+
+footer{
+    background:#f2fff6;
+    border-top:1px solid var(--border);
+    padding:55px 0 25px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:2fr 1fr 1fr;
+    gap:35px;
+}
+
+.footer-about p{
+    color:#718078;
+    font-size:13px;
+    line-height:1.9;
+    margin-top:15px;
+    max-width:350px;
+}
+
+.footer-column h3{
+    font-size:16px;
+    margin-bottom:18px;
+}
+
+.footer-column a{
+    display:block;
+    text-decoration:none;
+    color:#718078;
+    font-size:13px;
+    margin-bottom:13px;
+}
+
+.footer-column a:hover{
+    color:var(--green);
+}
+
+.copyright{
+    border-top:1px solid #dceee2;
+    margin-top:40px;
+    padding-top:22px;
+    text-align:center;
+    color:#849189;
+    font-size:12px;
+    line-height:1.8;
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+    .nav-links a:not(.nav-register){
+        display:none;
+    }
+
+    .hero{
+        padding:65px 0 40px;
+    }
+
+    .hero p{
+        font-size:14px;
+    }
+
+    .hero-buttons{
+        gap:10px;
+    }
+
+    .btn{
+        min-width:130px;
+        padding:15px 20px;
+        font-size:13px;
+    }
+
+    .growth-section{
+        margin:45px 18px 0;
+        padding:17px;
+    }
+
+    .services{
+        grid-template-columns:1fr;
+    }
+
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+    .steps{
+        grid-template-columns:1fr;
+    }
+
+    .feature-grid{
+        grid-template-columns:1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .footer-about{
+        grid-column:1/-1;
+    }
+
+    section.content-section{
+        padding:65px 0;
+    }
+
+    .about-text h2{
+        font-size:34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+<nav class="navbar">
+
+    <div class="brand">
+        <div class="logo">N</div>
+        <h2>NOVO <span>GROWTH</span></h2>
+    </div>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#support">Support</a>
+        <a href="register.html" class="nav-register">Register</a>
+    </div>
+
+</nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="container">
+
+    <div class="tag">
+        ✦ SMART DIGITAL PLATFORM
+    </div>
+
+    <h1>
+        Welcome To<br>
+        NOVO <span>GROWTH</span>
+    </h1>
+
+    <p>
+        A modern digital platform designed to make
+        account management, transactions and customer
+        assistance simple and convenient.
+    </p>
+
+    <div class="hero-buttons">
+        <a href="login.html" class="btn btn-green">
+            LOGIN →
+        </a>
+
+        <a href="register.html" class="btn btn-white">
+            REGISTER +
+        </a>
+    </div>
+
+    <!-- AI GROWTH CHART -->
+
+    <div class="growth-section">
+
+        <div class="growth-head">
+
+            <div class="growth-title">
+                <div class="ai-icon">✧</div>
+                <div>
+                    <h3>AI Growth Insights</h3>
+                    <p>Illustrative market growth visualization</p>
+                </div>
+            </div>
+
+            <div class="live">✦ AI INSIGHTS</div>
+
+        </div>
+
+        <div class="chart">
+
+            <svg viewBox="0 0 700 260"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <defs>
+                    <linearGradient id="area" x1="0" y1="0"
+                    x2="0" y2="1">
+                        <stop offset="0%"
+                        stop-color="#0cba68" stop-opacity=".30"/>
+                        <stop offset="100%"
+                        stop-color="#0cba68" stop-opacity="0"/>
+                    </linearGradient>
+                </defs>
+
+                <g stroke="#dcefe3" stroke-width="1">
+                    <path d="M30 40 H675"/>
+                    <path d="M30 90 H675"/>
+                    <path d="M30 140 H675"/>
+                    <path d="M30 190 H675"/>
+                </g>
+
+                <path
+                    d="M30 210
+                    C90 200 105 180 145 190
+                    S205 160 245 170
+                    S310 120 350 140
+                    S420 105 455 115
+                    S510 70 545 85
+                    S610 35 675 25
+                    L675 230 L30 230 Z"
+                    fill="url(#area)"/>
+
+                <path
+                    d="M30 210
+                    C90 200 105 180 145 190
+                    S205 160 245 170
+                    S310 120 350 140
+                    S420 105 455 115
+                    S510 70 545 85
+                    S610 35 675 25"
+                    stroke="#079b55"
+                    stroke-width="5"
+                    fill="none"
+                    stroke-linecap="round"/>
+
+                <circle cx="675" cy="25" r="8"
+                fill="#079b55" stroke="#ffffff"
+                stroke-width="4"/>
+
+            </svg>
+
+            <div class="chart-labels">
+                <span>START</span>
+                <span>GROWTH</span>
+                <span>PROGRESS</span>
+                <span>FUTURE</span>
+            </div>
+
+        </div>
+
+        <p class="growth-note">
+            AI-inspired visual illustration for market trends.
+            This graphic does not represent actual account
+            performance or guarantee investment returns.
+        </p>
+
+    </div>
+
+</div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="content-section" id="services">
+
+<div class="container">
+
+    <div class="section-heading">
+        <div class="small">OUR PLATFORM</div>
+        <h2>Explore Our <span>Services</span></h2>
+        <p>
+            Manage your account and access platform
+            services through one convenient place.
+        </p>
+    </div>
+
+    <div class="services">
+
+        <div class="service-card">
+            <div class="service-icon">↓</div>
+            <h3>Deposit Funds</h3>
+            <p>
+                View available payment instructions,
+                submit deposit requests and track
+                transaction verification.
+            </p>
+            <a href="login.html" class="service-link">
+                EXPLORE DEPOSIT →
+            </a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">↑</div>
+            <h3>Withdraw Funds</h3>
+            <p>
+                Submit withdrawal requests, review
+                payment details and monitor the
+                status of your transactions.
+            </p>
+            <a href="login.html" class="service-link">
+                EXPLORE WITHDRAWAL →
+            </a>
+        </div>
+
+        <div class="service-card">
+            <div class="service-icon">▤</div>
+            <h3>Complaint Box</h3>
+            <p>
+                Report an account or transaction
+                issue and submit your complaint
+                for the support team to review.
+            </p>
+            <a href="login.html" class="service-link">
+                SUBMIT COMPLAINT →
+            </a>
+        </div>
+
+        <div class="service-card" id="support">
+            <div class="service-icon">☏</div>
+            <h3>Customer Support</h3>
+            <p>
+                Get assistance with account access,
+                platform services and general
+                questions from our support team.
+            </p>
+            <a href="login.html" class="service-link">
+                GET SUPPORT →
+            </a>
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="content-section about" id="about">
+
+<div class="container">
+
+    <div class="about-grid">
+
+        <div class="about-visual">
+            <div class="big-logo">N ✦</div>
+            <h3>NOVO GROWTH</h3>
+            <p style="margin-top:15px;color:#dcffeb">
+                A NEW DIGITAL EXPERIENCE
+            </p>
+        </div>
+
+        <div class="about-text">
+
+            <div class="small">ABOUT OUR PLATFORM</div>
+
+            <h2>
+                Discover A<br>
+                Smarter <span>Experience</span>
+            </h2>
+
+            <p>
+                Novo Growth is a digital platform
+                focused on providing convenient
+                account access, transaction
+                management and customer assistance.
+
+                We aim to provide a clear and
+                user-friendly experience with
+                accessible platform information.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- HOW IT WORKS -->
+
+<section class="content-section">
+
+<div class="container">
+
+    <div class="section-heading">
+        <div class="small">GETTING STARTED</div>
+        <h2>How It <span>Works</span></h2>
+        <p>
+            Start using the platform in a few simple steps.
+        </p>
+    </div>
+
+    <div class="steps">
+
+        <div class="step">
+            <div class="step-number">01</div>
+            <h3>Create Account</h3>
+            <p>
+                Register an account and provide
+                the required information.
+            </p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">02</div>
+            <h3>Access Dashboard</h3>
+            <p>
+                Sign in to manage your account
+                and explore available services.
+            </p>
+        </div>
+
+        <div class="step">
+            <div class="step-number">03</div>
+            <h3>Manage Transactions</h3>
+            <p>
+                Submit and monitor transaction
+                requests through your account.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- FEATURES -->
+
+<section class="content-section features">
+
+<div class="container">
+
+    <div class="section-heading">
+        <div class="small">WHY NOVO GROWTH</div>
+        <h2>Designed For <span>Convenience</span></h2>
+    </div>
+
+    <div class="feature-grid">
+
+        <div class="feature">
+            <div class="feature-icon">✦</div>
+            <div>
+                <h3>Modern Interface</h3>
+                <p>Clean and user-friendly platform design.</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">⌂</div>
+            <div>
+                <h3>Account Management</h3>
+                <p>Convenient access to account information.</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">↗</div>
+            <div>
+                <h3>Transaction Tracking</h3>
+                <p>Review the status of submitted requests.</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <div class="feature-icon">☏</div>
+            <div>
+                <h3>Customer Assistance</h3>
+                <p>Access support for platform-related questions.</p>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- CALL TO ACTION -->
+
+<div class="container">
+
+    <div class="cta">
+
+        <h2>Start Your Novo Journey</h2>
+
+        <p>
+            Create your account and explore the
+            Novo Growth digital platform.
+        </p>
+
+        <a href="register.html">
+            CREATE ACCOUNT →
+        </a>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container">
+
+    <div class="footer-grid">
+
+        <div class="footer-about">
+
+            <div class="brand">
+                <div class="logo">N</div>
+                <h2>NOVO <span style="color:#079b55">GROWTH</span></h2>
+            </div>
+
+            <p>
+                A modern digital platform for account
+                management, transaction requests
+                and customer assistance.
