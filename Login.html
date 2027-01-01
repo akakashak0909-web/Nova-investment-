@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#079b59">
+<title>NOVO GROWTH | Login</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5faf7;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.login-box {
+    background: #fff;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.07);
+}
+
+.logo {
+    text-align: center;
+    color: #079b59;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.heading {
+    text-align: center;
+    color: #222;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.form-row label {
+    width: 115px;
+    flex-shrink: 0;
+    color: #333;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.form-row input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    border-bottom: 1.5px solid #bfcfc5;
+    outline: none;
+    padding: 10px 3px;
+    font-size: 14px;
+    background: transparent;
+}
+
+.form-row input:focus {
+    border-bottom-color: #079b59;
+}
+
+.password-wrap {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    border-bottom: 1.5px solid #bfcfc5;
+}
+
+.password-wrap input {
+    border: none;
+    flex: 1;
+    min-width: 0;
+}
+
+.show-btn {
+    border: none;
+    background: transparent;
+    color: #079b59;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 8px 2px;
+}
+
+.options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 12px;
+    margin: 5px 0 25px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #555;
+}
+
+.remember input {
+    accent-color: #079b59;
+}
+
+.options a,
+.bottom-links a {
+    color: #079b59;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    background: #079b59;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-btn:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.message {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 14px;
+}
+
+.bottom-links {
+    text-align: center;
+    margin-top: 22px;
+    color: #666;
+    font-size: 14px;
+    line-height: 2;
+}
+
+@media(max-width:380px) {
+    .form-row label {
+        width: 95px;
+        font-size: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+
+    <div class="logo">NOVO GROWTH</div>
+
+    <h2 class="heading">Welcome Back</h2>
+
+    <p class="subtitle">
+        Login to your account to continue
+    </p>
+
+    <form id="loginForm">
+
+        <div class="form-row">
+            <label>Email Address</label>
+            <input
+                type="email"
+                id="email"
+                placeholder="Enter your email"
+                autocomplete="email"
+                required
+            >
+        </div>
+
+        <div class="form-row">
+            <label>Password</label>
+
+            <div class="password-wrap">
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <button
+                    type="button"
+                    class="show-btn"
+                    id="showPassword"
+                >SHOW</button>
+            </div>
+        </div>
+
+        <div class="options">
+
+            <label class="remember">
+                <input type="checkbox" id="rememberMe">
+                Remember Me
+            </label>
+
+            <a href="forgot-password.html">
+                Forgot Password?
+            </a>
+
+        </div>
+
+        <button
+            type="submit"
+            class="login-btn"
+            id="loginBtn"
+        >
+            LOGIN
+        </button>
+
+        <p class="message" id="message"></p>
+
+    </form>
+
+    <div class="bottom-links">
+
+        Don't have an account?
+        <a href="register.html">Create Account</a>
+
+    </div>
+
+</div>
+
+<script>
+const passwordInput = document.getElementById("password");
+const showPasswordBtn = document.getElementById("showPassword");
+
+showPasswordBtn.addEventListener("click", function() {
+
+    if (passwordInput.type === "password") {
+        passwordInput.type = "text";
+        showPasswordBtn.textContent = "HIDE";
+    } else {
+        passwordInput.type = "password";
+        showPasswordBtn.textContent = "SHOW";
+    }
+
+});
+</script>
+
+<script type="module" src="./js/login.js"></script>
+
+</body>
+</html>
