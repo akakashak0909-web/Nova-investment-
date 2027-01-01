@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVO GROWTH | Register</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5faf7;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.register-box {
+    background: white;
+    width: 100%;
+    max-width: 450px;
+    padding: 30px 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.07);
+}
+
+.logo {
+    text-align: center;
+    color: #079b59;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.heading {
+    text-align: center;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.form-row label {
+    width: 115px;
+    flex-shrink: 0;
+    color: #333;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.form-row input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    border-bottom: 1.5px solid #bfcfc5;
+    outline: none;
+    padding: 10px 3px;
+    font-size: 14px;
+    background: transparent;
+}
+
+.form-row input:focus {
+    border-bottom-color: #079b59;
+}
+
+.password-wrap {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    border-bottom: 1.5px solid #bfcfc5;
+}
+
+.password-wrap input {
+    border: none;
+    flex: 1;
+    min-width: 0;
+}
+
+.show-btn {
+    border: none;
+    background: transparent;
+    color: #079b59;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 8px 2px;
+}
+
+.register-btn {
+    width: 100%;
+    padding: 14px;
+    background: #079b59;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.register-btn:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.message {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 14px;
+}
+
+.login-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+.login-link a {
+    color: #079b59;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media(max-width:380px) {
+    .form-row label {
+        width: 95px;
+        font-size: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="register-box">
+
+    <div class="logo">NOVO GROWTH</div>
+
+    <h2 class="heading">Create Account</h2>
+
+    <p class="subtitle">
+        Register and start your journey with us
+    </p>
+
+    <form id="registerForm">
+
+        <div class="form-row">
+            <label>Full Name</label>
+            <input type="text" id="fullName"
+            placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-row">
+            <label>Email Address</label>
+            <input type="email" id="email"
+            placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-row">
+            <label>Mobile Number</label>
+            <input type="tel" id="mobile"
+            placeholder="Enter mobile number" required>
+        </div>
+
+        <div class="form-row">
+            <label>Password</label>
+            <div class="password-wrap">
+                <input type="password" id="password"
+                placeholder="Create password"
+                minlength="6" required>
+                <button type="button" class="show-btn"
+                data-target="password">SHOW</button>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <label>Confirm Password</label>
+            <div class="password-wrap">
+                <input type="password" id="confirmPassword"
+                placeholder="Confirm password"
+                minlength="6" required>
+                <button type="button" class="show-btn"
+                data-target="confirmPassword">SHOW</button>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <label>Referral Code</label>
+            <input type="text" id="referralCode"
+            placeholder="Optional">
+        </div>
+
+        <button type="submit" class="register-btn"
+        id="registerBtn">
+            CREATE ACCOUNT
+        </button>
+
+        <p class="message" id="message"></p>
+
+    </form>
+
+    <div class="login-link">
+        Already have an account?
+        <a href="login.html">Login Now</a>
+    </div>
+
+</div>
+
+<script>
+document.querySelectorAll(".show-btn").forEach(button => {
+    button.addEventListener("click", () => {
+        const field = document.getElementById(button.dataset.target);
+
+        if (field.type === "password") {
+            field.type = "text";
+            button.textContent = "HIDE";
+        } else {
+            field.type = "password";
+            button.textContent = "SHOW";
+        }
+    });
+});
+</script>
+
+<script type="module" src="./js/register.js"></script>
+
+</body>
+</html>
